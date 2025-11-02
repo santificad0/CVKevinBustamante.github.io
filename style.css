@@ -1,0 +1,70 @@
+/* --- Estilos Generales --- */
+body {
+    font-family: Arial, sans-serif; /* Una fuente simple y legible */
+    background-color: #f4f4f4; /* Un fondo gris claro */
+    color: #333; /* Color de texto principal (gris oscuro) */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px; /* Ancho máximo de tu CV */
+    margin: 0 auto; /* Centra el CV en la página */
+    background-color: #ffffff; /* Fondo blanco para el "papel" */
+    padding: 30px;
+    border-radius: 8px; /* Esquinas redondeadas */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Una sombra suave */
+}
+
+/* --- Encabezado (Header) --- */
+header {
+    text-align: center; /* Centra todo el texto e imagen del header */
+    padding-bottom: 20px;
+    border-bottom: 2px solid #eeeeee; /* Una línea divisoria sutil */
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* ¡Esto hace la imagen redonda! */
+    object-fit: cover; /* Evita que la imagen se distorsione */
+    border: 4px solid #3498db; /* Un borde de color azul */
+}
+
+h1 {
+    color: #2c3e50; /* Un color azul oscuro para el nombre */
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #3498db; /* Un color azul más claro para los títulos */
+    margin-top: 0;
+    font-weight: 300; /* Texto un poco más fino */
+}
+
+/* --- Secciones Principales --- */
+section {
+    margin-bottom: 25px; /* Espacio entre secciones */
+}
+
+section h2 {
+    border-bottom: 1px solid #3498db;
+    padding-bottom: 5px;
+    color: #2c3e50; /* Mismo azul oscuro que el H1 */
+    font-weight: 700; /* Más grueso para los títulos de sección */
+}
+
+/* --- Listas (para contacto, experiencia) --- */
+ul {
+    list-style-type: none; /* Quita los puntos de las listas */
+    padding-left: 0;
+}
+
+/* --- Pie de Página --- */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #999;
+}
